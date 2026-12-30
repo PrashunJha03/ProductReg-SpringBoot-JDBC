@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Registration</title>
+</head>
+<body>
+
+    <h2>Product Registration</h2>
+
+    <form action="/save" method="post">
+
+        Product Name:
+        <input type="text" name="pname" required>
+        <br><br>
+
+        Price:
+        <input type="number" name="price" step="0.01" required>
+        <br><br>
+
+        Quantity:
+        <input type="number" name="quantity" required>
+        <br><br>
+
+        <input type="submit" value="Register Product">
+
+    </form>
+
+    <br>
+
+    <a href="/view">View All Products</a>
+
+</body>
+</html>
